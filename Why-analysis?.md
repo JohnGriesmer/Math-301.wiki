@@ -3,4 +3,5 @@ Mathematical analysis is the part of mathematics that deals with limits, continu
 Analysis will let you:
 
 Prove that estimates, like $\sqrt{2}\approx 1.41$, are correct.
+Prove that if $f'(x)=0$ for every $x$, then $x$ is constant.
 
