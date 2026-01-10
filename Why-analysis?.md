@@ -2,6 +2,20 @@ Mathematical analysis is the part of mathematics that deals with limits, continu
 
 Analysis will let you:
 
-Prove that estimates, like $\sqrt{2}\approx 1.41$, are correct.
-Prove that if $f'(x)=0$ for every $x$, then $x$ is constant.
+* Prove that estimates, like $\sqrt{2}\approx 1.41$, are correct.
+* Prove that if $f'(x)=0$ for every $x$, then $x$ is constant.
+* Prove the Fundamental Theorem of Calculus.
+* Prove or disprove that the heat equation has a solution.
+* Extend linear algebra to handle *infinite dimensional* vector spaces.
+
+Find "pathological" or "monstrous" objects, that seem frightening at first.
+
+* A function that is discontinuous everywhere 
+* A function that is continuous and nowhere differentiable
+
+It will also let you "tame" such monsters, either by showing that they pose no threat to your intended application, or that you can build methods of calculation to handle them.
+
+This semester:
+
+We begin by making definitions designed to isolate useful properties of the set of real numbers.  We'll use these definitions to prove seemingly familiar facts, like "the square root of 2 is a real number."  Then we will package these facts and techniques in an easy-to-use interface, some of which you will recognize from calculus.  This is the *beginning* of a process that will give you the tools needed to build your own mathematical spaces, objects, and techniques required for whatever applications you have in mind.
 
