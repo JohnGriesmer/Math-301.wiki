@@ -1,6 +1,6 @@
 ### 1. Review of set concepts from Math 300
 
-Often numbers are defined in terms of set membership, and sets are often defined by intersections and unions.  In Math 300 you saw that the following operations and relations are defined for two sets $A$ and $B$:
+Often numbers are defined in terms of set membership, and sets are often defined using intersection and union.  In Math 300 you saw that the following operations and relations are defined for two sets $A$ and $B$:
 
 * Intersection: $A\cap B$ is the set of elements $x$ satisfying $x\in A$ and $x\in B$ simultaneously
 * Union: $A\cup B$ is the set of elements $x$ satisfying $x\in A$ or $x\in B$ (recall that "or" is inclusive).
