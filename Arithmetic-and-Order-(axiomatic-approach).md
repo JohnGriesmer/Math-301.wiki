@@ -1,4 +1,4 @@
-### Algebra
+### 1. Algebra
 
 The algebra facts we will use are familiar from high school algebra classes.  These include:
 
@@ -8,7 +8,7 @@ The algebra facts we will use are familiar from high school algebra classes.  Th
 
 
 ***
-### Order
+### 2. Order
 
 We will also use the " $\leq$ " symbol, which denotes a *relation* between pairs of numbers, called the order relation (or just "order").  For any two numbers $a$ and $b$, " $a\leq b$ " is a statement, which is either true or false.
 
@@ -28,7 +28,7 @@ The **Trichotomy property** of the real numbers is fundamental.  It has two part
 > (ii) If $x\leq 0$ and $0\leq x$ then $x=0$.
 
 ***
-### Algebra and order
+### 3. Algebra and order
 
 Much of analysis is about the relationship between addition, multiplication, and inequalities. Two basic properties are:
 
@@ -45,7 +45,7 @@ You can also prove statements like:
 You'll be expected to use these facts about order, addition, and multiplication in proofs.
 
 ***
-### Example: prove that if $x$ is a number, then $(1+x)^2\geq 1+2x$.
+### Example 1: prove that if $x$ is a number, then $(1+x)^2\geq 1+2x$.
 
 **Proof.** Assume $x$ is a number. We will prove that $(1+x)^2\geq 1+2x.$ Expanding the left-hand side, we have 
 ```math
@@ -55,7 +55,23 @@ You'll be expected to use these facts about order, addition, and multiplication 
 ```math 
 1+2x+x^2\geq 1+2x+0, \qquad (2)
 ``` 
-since $x^2\geq 0$ no matter what $x$ is.  Combining (1) and (2), we get $(1+x)^2\geq 1+2x$. $\square$
+since $x^2\geq 0$ no matter what $x$ is.  Combining (1) and (2), we get $(1+x)^2\geq 1+2x$. $\qquad \square$
+
+
+***
+
+
+### Example 2: prove that if $0\leq x\leq y$, then $x^2\leq y^2$.
+
+**Proof.**  Assume
+```
+0\leq x\leq y  \qquad (1)
+```  
+
+Multiplying each side of (1) by $x$, we get $0\cdot x \leq x x \leq xy$, since $x\geq 0$.  This simplifies to $0\leq x^2\leq xy$$.  
+
+Multiplying each side of (1) by $y$, we get $0\leq xy \leq y^2$.  So we have $x^2\leq xy$$ and $xy\leq y^2$, which combine to give us $x^2\leq y^2$.  This completes the proof.  $\qquad \square$
+***
 
 
 
