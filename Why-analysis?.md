@@ -5,7 +5,6 @@ Analysis will let you:
 * Prove that estimates, like $\sqrt{2}\approx 1.41$, are correct.
 * Prove that if $f'(x)=0$ for every $x$, then $x$ is constant.
 * Prove the Fundamental Theorem of Calculus.
-* Prove or disprove that the heat equation has a solution.
 * Extend linear algebra to handle *infinite dimensional* vector spaces.
 
 Find "pathological" or "monstrous" objects, that seem frightening at first.
