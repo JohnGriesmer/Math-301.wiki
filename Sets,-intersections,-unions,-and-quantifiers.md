@@ -1,6 +1,6 @@
 ### 1. Review of set concepts from Math 300
 
-Often numbers are defined in terms of set membership, and sets are often defined by intersections and unions.  In Math 300 you learned that if $A$ and $B$ are sets, then
+Often numbers are defined in terms of set membership, and sets are often defined by intersections and unions.  In Math 300 you saw that the following operations and relations are defined for two sets $A$ and $B$:
 
 * Intersection: $A\cap B$ is the set of elements $x$ satisfying $x\in A$ and $x\in B$ simultaneously
 * Union: $A\cup B$ is the set of elements $x$ satisfying $x\in A$ or $x\in B$ (recall that "or" is inclusive).
@@ -23,9 +23,9 @@ Being able to take unions and intersections of *sequences* of sets provides powe
 
 Here is a sequence of sets, **indexed** by the natural numbers.
 
-$A_1 = \{1\}$, $A_2 = \{1, 2\}$, $A_3 = \{1,2,3\}$, ...
+$A_1 = \\{1\\}$, $A_2 = \\{1, 2\\}$, $A_3 = \\{1,2,3\\}$, ...
 
-In general, $A_n:= \{k\in \mathbb N : 1\leq k\leq n\}$.
+In general, $A_n:= \\{k\in \mathbb N : 1\leq k\leq n\\}$.
 
 We can form unions such as $\bigcup_{n=1}^{4} A_n$, meaning $A_1\cup A_2\cup A_3\cup A_4$ and intersections such as $\bigcap_{n=1}^{3} A_n$, meaning $A_1\cap A_2 \cap A_3$.
 
@@ -45,7 +45,13 @@ Given any sequence of sets $A_1$, $A_2$, $A_3$, $\dots$ indexed by the natural n
 
 ### Example 2.
 
-With the sequence of sets $A_n = \{1,\dots,n\}$ defined above, (a) Determine whether $50\in \bigcup_{n=1}^\infty A_n$.  (b)  Determine whether $50\in \bigcap_{n=1}^\infty A_n$. (c) Determine whether $1\in \bigcap_{n=1}^\infty A_n$.
+With the sequence of sets $A_n = \\{1,\dots,n\\}$ defined above, 
+
+(a) Determine whether $50\in \bigcup_{n=1}^\infty A_n$. 
+ 
+(b)  Determine whether $50\in \bigcap_{n=1}^\infty A_n$.
+
+(c) Determine whether $1\in \bigcap_{n=1}^\infty A_n$.
 
 **Solution.** (a) $50\in \bigcup_{n=1}^\infty A_n$, since there is at least one $n$ (namely $n=50$) such that $50\in A_{n}$.
 
