@@ -15,7 +15,7 @@ For example: the intervals $(2,5)$ and $[1,4]$ are subsets of $\mathbb R$.
 
 Their intersection $(2,5)\cap [1,4]$ is the set $\\{x: x\in (2,5) \text{ and } x\in [1,4]\\}$, which simplifies to $(2,4]$.
 
-Their union is the set $\\{x : x\in (2,5) \text{ or } x\in [1,4]\\}$, which simplifies to $[1,5)$.
+Their union $(2,5)\cup [1,4]$ is the set $\\{x : x\in (2,5) \text{ or } x\in [1,4]\\}$, which simplifies to $[1,5)$.
 
 ### 2. Quantifiers
 
