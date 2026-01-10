@@ -64,13 +64,13 @@ since $x^2\geq 0$ no matter what $x$ is.  Combining (1) and (2), we get $(1+x)^2
 ### Example 2: prove that if $0\leq x\leq y$, then $x^2\leq y^2$.
 
 **Proof.**  Assume
-```
+```math
 0\leq x\leq y  \qquad (1)
 ```  
 
-Multiplying each side of (1) by $x$, we get $0\cdot x \leq x x \leq xy$, since $x\geq 0$.  This simplifies to $0\leq x^2\leq xy$$.  
+Multiplying each side of (1) by $x$, we get $0\cdot x \leq x x \leq xy$, since $x\geq 0$.  This simplifies to $0\leq x^2\leq xy$.  
 
-Multiplying each side of (1) by $y$, we get $0\leq xy \leq y^2$.  So we have $x^2\leq xy$$ and $xy\leq y^2$, which combine to give us $x^2\leq y^2$.  This completes the proof.  $\qquad \square$
+Multiplying each side of (1) by $y$, we get $0\leq xy \leq y^2$.  So we have $x^2\leq xy$ and $xy\leq y^2$, which combine to give us $x^2\leq y^2$.  This completes the proof.  $\qquad \square$
 ***
 
 
