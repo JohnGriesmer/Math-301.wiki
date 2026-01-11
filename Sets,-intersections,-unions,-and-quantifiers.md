@@ -83,7 +83,7 @@ Suppose $B_1, B_2, B_3, \dots$ is a sequence of subsets of $\mathbb Z$.  Simplif
 
 (b) For all $n\in \mathbb N$, $10\in B_n$
 
-(c) For all $x\in \mathbb Z$, $x\notin \bigcap_{n=1}^\infty B_n$.  Further simplifying: for all $x\in \mathbb Z$, there exists $n\in \mathbb N such that $x\notin B_n$.
+(c) For all $x\in \mathbb Z$, $x\notin \bigcap_{n=1}^\infty B_n$.  Further simplifying: for all $x\in \mathbb Z$, there exists $n\in \mathbb N$ such that $x\notin B_n$.
 
 
 
