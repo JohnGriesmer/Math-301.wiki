@@ -65,7 +65,25 @@ With the sequence of sets $A_n = \\{1,\dots,n\\}$ defined above,
 
 ***Warning*** it is tempting to try to interpret the symbol " $\bigcap_{n=1}^\infty$ " in terms of limits.  Resist this temptation!
 
+***
 
+### Example 3.
+
+Suppose $B_1, B_2, B_3, \dots$ is a sequence of subsets of $\mathbb Z$.  Simplify the following statements in terms of quantifiers (without the symbols $\bigcup$ or $\bigcap$).
+
+(a) $10\in \bigcup_{n=1}^\infty B_n$
+
+(b) $10\in \bigcap_{n=1}^\infty B_n$
+
+(c) $\bigcap_{n=1}^\infty B_n= \varnothing$
+
+**Solution.** These statements simplify as follows:
+
+(a) There exists $n$ such that $10\in B_n$.
+
+(b) For all $n\in \mathbb N$, $10\in B_n$
+
+(c) For all $x\in \mathbb Z$, $x\notin \bigcap_{n=1}^\infty B_n$.  Further simplifying: for all $x\in \mathbb Z$, there exists $n\in \mathbb N such that $x\notin B_n$.
 
 
 
