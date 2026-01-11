@@ -29,6 +29,8 @@ In general, $A_n:= \\{k\in \mathbb N : 1\leq k\leq n\\}$.
 
 We can form unions such as $\bigcup_{n=1}^{4} A_n$, meaning $A_1\cup A_2\cup A_3\cup A_4$ and intersections such as $\bigcap_{n=1}^{3} A_n$, meaning $A_1\cap A_2 \cap A_3$.
 
+***
+
 ### Example 1.  
 
 (a) Determine whether $3\in A_1\cup A_2\cup A_3\cup A_4$. 
@@ -42,6 +44,8 @@ We can form unions such as $\bigcup_{n=1}^{4} A_n$, meaning $A_1\cup A_2\cup A_3
 (c) $1\in A_1\cap A_2\cap A_3$, since $1\in A_1$, $1\in A_2,$ and $1\in A_3$.
 
 Given any sequence of sets $A_1$, $A_2$, $A_3$, $\dots$ indexed by the natural numbers, we will **define** their union $\bigcup_{n=1}^\infty A_n$ to be the set $\\{x: \text{ there exists an } n\in \mathbb N \text{ such that } x\in A_n\\}$.  Likewise we define their intersection $\bigcap_{n=1}^\infty A_n$ to be $\\{ x: \text{ for all } n\in \mathbb N, x\in A_n\\}$.
+
+***
 
 ### Example 2.
 
