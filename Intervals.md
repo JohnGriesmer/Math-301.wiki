@@ -6,6 +6,6 @@ the *open interval* $(a,b):= \\{x\in \mathbb R : a<x<b\\}$;
 
 the *closed interval* $[a,b]:= \\{x\in \mathbb R: a\leq x \leq b\\}$;
 
-the *half-open intervals $(a,b]: = \\{x \in \mathbb R: a< x\leq b\\}$, $[a,b):=\\{x\in \mathbb R: a\leq x < b\\}$
+the *half-open intervals* $(a,b]: = \\{x \in \mathbb R: a< x\leq b\\}$ and $[a,b):=\\{x\in \mathbb R: a\leq x < b\\}$.
 
 
