@@ -1,3 +1,9 @@
+Objectives
+
+I. Determine whether an element belongs to a given intersection or union of sets.
+
+II. Interpret the symbols $\bigcap_{n=1}^\infty A_n$ and $\bigcup_{n=1}^\infty A_n$ in terms of quantifiers.
+
 ### 1. Review of set concepts from Math 300
 
 Often numbers are defined in terms of set membership, and sets are often defined using intersection and union.  In Math 300 you saw that the following operations and relations are defined for two sets $A$ and $B$:
@@ -44,7 +50,12 @@ With the sets $A_1, A_2, \dots$ defined above,
 
 (c) $1\in A_1\cap A_2\cap A_3$, since $1\in A_1$, $1\in A_2,$ and $1\in A_3$.
 
-Given any sequence of sets $A_1$, $A_2$, $A_3$, $\dots$ indexed by the natural numbers, we will **define** their union $\bigcup_{n=1}^\infty A_n$ to be the set $\\{x: \text{ there exists an } n\in \mathbb N \text{ such that } x\in A_n\\}$.  Likewise we define their intersection $\bigcap_{n=1}^\infty A_n$ to be $\\{ x: \text{ for all } n\in \mathbb N, x\in A_n\\}$.
+***
+**Definition 1** (intersection and union for sequences of sets)
+
+Given any sequence of sets $A_1$, $A_2$, $A_3$, $\dots$ indexed by the natural numbers, we will **define** their union $\bigcup_{n=1}^\infty A_n$ to be the set $\\{x: \text{ there exists an } n\in \mathbb N \text{ such that } x\in A_n\\}$.  
+
+Likewise we define their intersection $\bigcap_{n=1}^\infty A_n$ to be $\\{ x: \text{ for all } n\in \mathbb N, x\in A_n\\}$.
 
 ***
 
