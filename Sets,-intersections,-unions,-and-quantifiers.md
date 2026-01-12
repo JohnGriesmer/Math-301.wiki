@@ -25,13 +25,14 @@ Here is a sequence of sets, **indexed** by the natural numbers.
 
 $A_1 = \\{1\\}$, $A_2 = \\{1, 2\\}$, $A_3 = \\{1,2,3\\}$, ...
 
-In general, $A_n:= \\{k\in \mathbb N : 1\leq k\leq n\\}$.
+In general, $A_n:= \\{k\in \mathbb N : 1\leq k\leq n\\}$.  We'll use these sets in Example 1 and 2 below.
 
 We can form unions such as $\bigcup_{n=1}^{4} A_n$, meaning $A_1\cup A_2\cup A_3\cup A_4$ and intersections such as $\bigcap_{n=1}^{3} A_n$, meaning $A_1\cap A_2 \cap A_3$.
 
 ***
 
 ### Example 1.  
+With the sets $A_1, A_2, \dots$ defined above,
 
 (a) Determine whether $3\in A_1\cup A_2\cup A_3\cup A_4$. 
 (b) Determine whether $3\in A_1\cap A_2\cap A_3$.  
