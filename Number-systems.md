@@ -8,7 +8,7 @@ $\mathbb Z$ - the set of integers, $\\{\dots, -3, -2, -1, 0, 1, 2, 3, \dots\\}$.
 
 $\mathbb Z$ is the smallest set including $1$ which is closed under addition, subtraction, and multiplication.
 
-$\mathbb Q$ - the set of rational numbers $\\{a/b : a, b\in \mathbb Z, b\neq 0\\}$
+$\mathbb Q$ - the set of rational numbers $\\{\frac{a}{b} : a, b\in \mathbb Z, b\neq 0\\}$
 
 $\mathbb Q$ is the smallest set including $1$ which is closed under addition, subtraction, multiplication, and division.
 
