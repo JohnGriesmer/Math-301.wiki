@@ -51,7 +51,7 @@ With the sets $A_1, A_2, \dots$ defined above,
 (c) $1\in A_1\cap A_2\cap A_3$, since $1\in A_1$, $1\in A_2,$ and $1\in A_3$.
 
 ***
-**Definition 1** (intersection and union for sequences of sets)
+###Definition 1 (intersection and union for sequences of sets)
 
 Given any sequence of sets $A_1$, $A_2$, $A_3$, $\dots$ indexed by the natural numbers, we will **define** their union $\bigcup_{n=1}^\infty A_n$ to be the set $\\{x: \text{ there exists an } n\in \mathbb N \text{ such that } x\in A_n\\}$.  
 
