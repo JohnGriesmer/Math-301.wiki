@@ -1,3 +1,5 @@
+This is a brief description of why you'd want to study analysis.  Our course textbook (Abbott's _Understanding Analysis_) more detailed motivation.
+
 Mathematical analysis is the part of mathematics that deals with limits, continuity, differentiation, and integration. This brief description sounds like calculus, but there's much more. Mastering analysis will give you the tools to construct and explore new spaces of mathematical objects suited to whatever application you have in mind.
 
 Analysis will let you:
@@ -5,14 +7,15 @@ Analysis will let you:
 * Prove that estimates, like $\sqrt{2}\approx 1.41$, are correct.
 * Prove that if $f'(x)=0$ for every $x$, then $x$ is constant.
 * Prove the Fundamental Theorem of Calculus.
+* Prove existence and uniqueness of solutions to (many) differential equations.
 * Extend linear algebra to handle *infinite dimensional* vector spaces.
 
-Find "pathological" or "monstrous" objects, that seem frightening at first.
+Find "pathological" or "monstrous" objects, such as:
 
 * A function that is discontinuous everywhere 
 * A function that is continuous and nowhere differentiable
 
-It will also let you "tame" such monsters, either by showing that they pose no threat to your intended application, or that you can build methods of calculation to handle them.
+It will also let you "tame" such monsters, by showing that they pose no threat to your intended application, or by building methods of calculation to handle them.
 
 This semester:
 
